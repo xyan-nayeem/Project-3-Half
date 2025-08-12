@@ -70,7 +70,7 @@ a{
      font-weight: 400;
 }
 .social a:hover{
-  background-color: deeppink;
+  color: deeppink;
 }
                /* <!-- Ekhane menu ar kaj ses  -->  <!-- Ekhane menu ar kaj ses  -->  */
 #bannerpart{
@@ -258,7 +258,7 @@ display: flex;
  border-top-right-radius: 20px;
  border-bottom-left-radius: 20px;
  transition: .3s;
- 
+ position: relative;
 }
 .member h2{
     font-size: 60px;
@@ -276,5 +276,223 @@ display: flex;
          box-shadow: 13px -11px 52px 21px rgba(40, 129, 107, 0.75);
 -webkit-box-shadow: 13px -11px 52px 21px rgba(79, 81, 119, 0.75);
 -moz-box-shadow: 13px -11px 52px 21px rgba(57, 179, 201, 0.75);
-
+}
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: red;
+    position: absolute;
+    top: 83px;
+    right: 74px;
+}
+                                       /* Ekhane popular ar kaj suro  */   
+#two-logo{
+    
+    background-color: black;
+    color: white;
+    padding-bottom: 100px;
+    
+}
+.popular{
+    display: flex;
+    justify-content: end;
+}
+.popular h2 {
+    font-size: 38px;
+    font-weight: 600;
+    color: #FFFF;
+    width: 474px;
+    text-align: right;
+    position: relative;
+}
+.popular h2::after{
+  position: absolute;
+    height: 5px;
+    width: 149px;
+    background-color: red;
+    content: "";
+    bottom: 17px;
+    right: 170px;
+}
+.Game{
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+.Around {
+    width: 50%;
+    height: 500px;
+}
+.trend{
+    width: 50%;
+    height: 513px;
+    padding-top: 163px;
+}
+     /* onek jamelar kaj ses ei porjonto  */
+     /* Ekhon arektar kaj suro  */
+     #video{
+        padding: 100px;
+        background-color:black;
+     }
+     .live-sream h2{
+         font-size: 38px;
+    font-weight: 600;
+    color: #FFFF;
+    width: 474px;
+    position: relative;
+     }
+     .live-sream h2::before{
+          position: absolute;
+    height: 5px;
+    width: 149px;
+    background-color: red;
+    content: "";
+    bottom: 17px;
+    right: 170px;
+     }
+     .three-wrapper{
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        padding-top: 80px;
+     }
+     .zero img{
+     filter: grayscale(100%);
+    transition: filter 0.4s ease;
+     }
+     .zero img:hover{
+         filter: grayscale(0%);
+    transition: filter 0.4s ease;
+     }
+     .league img :hover{
+         filter: grayscale(100%);
+    transition: filter 0.4s ease;
+     }
+     .league img{
+ filter: grayscale(0%);
+    transition: filter 0.4s ease;
+} 
+   .palding img{
+      filter: grayscale(100%);
+    transition: filter 0.4s ease;
+   }
+   .palding img:hover{
+       filter: grayscale(0%);
+    transition: filter 0.4s ease;
+   }
+ .Match h3{
+    font-size: 25px;
+    font-weight: 500;
+    margin-left:40%;
+    color: #FFFF;
+    padding-top: 60px;
+ }
+ .Team{
+    padding-top: 50px ;
+    display: flex;
+    justify-content: space-between;
+ }
+ .Team-delta img:hover{
+        background-color:transparent;
+ transition: 0.2s;
+    box-shadow: 13px -11px 52px 21px rgba(28, 5, 54, 0.75);
+-webkit-box-shadow: 13px -11px 52px 21px rgba(105, 16, 207, 0.75);
+-moz-box-shadow: 13px -11px 52px 21px rgba(81, 11, 83, 0.75); 
+ }
+ .Team-alpa img:hover{
+         background-color:transparent;
+      transition: 0.2s;
+          box-shadow: 13px -11px 52px 21px rgba(210, 206, 214, 0.75);
+-webkit-box-shadow: 13px -11px 52px 21px rgba(168, 169, 177, 0.75);
+-moz-box-shadow: 13px -11px 52px 21px rgba(81, 11, 83, 0.75);
+ }
+ .Team-devil img:hover{
+             background-color:transparent;
+      transition: 0.2s;
+          box-shadow: 13px -11px 52px 21px rgba(197, 188, 206, 0.75);
+-webkit-box-shadow: 13px -11px 52px 21px rgba(18, 180, 209, 0.75);
+-moz-box-shadow: 13px -11px 52px 21px rgba(81, 11, 83, 0.75);
+ }
+ .Team-ninza img:hover{
+                 background-color:transparent;
+      transition: 0.2s;
+          box-shadow: 13px -11px 52px 21px rgba(197, 188, 206, 0.75);
+-webkit-box-shadow: 13px -11px 52px 21px rgba(230, 217, 36, 0.75);
+-moz-box-shadow: 13px -11px 52px 21px rgba(81, 11, 83, 0.75);
+ }
+ .Team h3 {
+    color: #FFFF;
+    font-size: 40px;
+    font-weight: 500px;
+ }
+ .team{
+       padding-top: 50px ;
+    display: flex;
+    justify-content: space-between;
+ }
+ .team h3{
+      color: #FFFF;
+    font-size: 40px;
+    font-weight: 500px;
+ }
+           /* Ekhane 1 ta section ses korlam  */
+#Top-Game{
+    padding: 70px;
+    background-color: black;
+}
+.Flex-wrapper{
+      display: flex;
+    justify-content: end;
+}
+.Flex-wrapper h2{
+     font-size: 38px;
+    font-weight: 600;
+    color: #FFFF;
+    width: 474px;
+    text-align: right;
+    position: relative;
+}
+.Flex-wrapper h2::after{
+  position: absolute;
+    height: 5px;
+    width: 149px;
+    background-color: red;
+    content: "";
+    bottom: 17px;
+    right: 170px;
+}
+.Four-Display{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 50px;
+}
+.Horizon img:hover{
+     background-color:transparent;
+ transition: 0.2s;
+    box-shadow: 13px -11px 52px 21px rgba(28, 5, 54, 0.75);
+-webkit-box-shadow: 13px -11px 52px 21px rgba(105, 16, 207, 0.75);
+-moz-box-shadow: 13px -11px 52px 21px rgba(81, 11, 83, 0.75);
+}
+.Libaration img:hover{
+     background-color:transparent;
+      transition: 0.2s;
+          box-shadow: 13px -11px 52px 21px rgba(210, 206, 214, 0.75);
+-webkit-box-shadow: 13px -11px 52px 21px rgba(168, 169, 177, 0.75);
+-moz-box-shadow: 13px -11px 52px 21px rgba(81, 11, 83, 0.75);
+}
+.Fotball img:hover{
+         background-color:transparent;
+      transition: 0.2s;
+          box-shadow: 13px -11px 52px 21px rgba(197, 188, 206, 0.75);
+-webkit-box-shadow: 13px -11px 52px 21px rgba(18, 180, 209, 0.75);
+-moz-box-shadow: 13px -11px 52px 21px rgba(81, 11, 83, 0.75);
+}
+.Update img:hover{
+             background-color:transparent;
+      transition: 0.2s;
+          box-shadow: 13px -11px 52px 21px rgba(197, 188, 206, 0.75);
+-webkit-box-shadow: 13px -11px 52px 21px rgba(230, 217, 36, 0.75);
+-moz-box-shadow: 13px -11px 52px 21px rgba(81, 11, 83, 0.75);
 }
